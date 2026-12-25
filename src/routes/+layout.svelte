@@ -7,6 +7,7 @@
 		addCloudinaryUrlTransformation,
 		instantiateObject,
 		jdgNavItem,
+		jdgSharedUrlsStore,
 		pmx3dWebsiteRepoName,
 		repoName
 	} from 'jdg-ui-svelte';
@@ -85,7 +86,7 @@
 		{appVersion}
 		alignItems="center"
 		showDevToolsButton={true}
-		copyright="PARAMETRIX3D, LLC"
+		copyrightHref={$jdgSharedUrlsStore.jdgWebsite}
 	></JDGFooter>
 </JDGAppContainer>
 
