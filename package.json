@@ -2,6 +2,7 @@
 	"name": "pmx-website",
 	"version": "3.1.2",
 	"private": true,
+	"packageManager": "yarn@4.12.0",
 	"scripts": {
 		"dev": "vite dev --port 5176",
 		"build": "vite build",
